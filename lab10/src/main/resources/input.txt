@@ -1,6 +1,0 @@
-en-US;1,234.56
-de-DE;1.234,56
-fr-FR;12,5
-en-US;abc
-de-DE;12,5xyz
-en-US;1e400
