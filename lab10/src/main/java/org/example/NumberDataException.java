@@ -1,3 +1,5 @@
+package org.example;
+
 public class NumberDataException extends Exception {
     private final int lineNumber;
     public NumberDataException(int lineNumber, String message) {
