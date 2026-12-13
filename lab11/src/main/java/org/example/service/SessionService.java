@@ -4,6 +4,7 @@ import org.example.model.RaceSession;
 import org.example.model.Session;
 import org.example.model.SessionType;
 import org.example.storage.SessionRepository;
+import org.example.storage.SessionSource;
 
 import java.util.*;
 import java.util.function.Predicate;
@@ -53,6 +54,20 @@ public class SessionService {
             }
         }
         return max;
+    }
+
+    public int importFrom(SessionSource source) {
+        int imported = 0;
+        for (Session session : source.fetchSessions()) {
+            if (sessions.stream().noneMatch(s -> s.getId() == session.getId())) {
+                sessions.add(session);
+                imported++;
+            }
+        }
+        if (imported > 0) {
+            repository.saveAll(sessions);
+        }
+        return imported;
     }
 
     public List<Session> filter(Predicate<Session> criteria) {

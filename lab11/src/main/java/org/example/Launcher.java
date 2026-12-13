@@ -4,6 +4,7 @@ import javafx.application.Application;
 import org.example.model.*;
 import org.example.service.SessionService;
 import org.example.storage.FileSessionRepository;
+import org.example.storage.FileSessionSource;
 
 import java.nio.file.Path;
 import java.time.LocalDate;
@@ -35,7 +36,7 @@ public class Launcher {
         service.bestLapOnTrack("Spa").ifPresent(session -> System.out.println("Best on Spa: " + session));
         System.out.println(service.bestLapOnTrack("Nowhere"));   // Optional.empty — и никакого NPE
 // true, файл обновился
-
+        System.out.println(service.importFrom(new FileSessionSource(Path.of("data/import.json"))));
 
         //            Session race = SessionFactory.createRace(3, "Monza", "Porsche 963",
 //                    LocalDate.of(2026, 12, 11), Weather.WET, 90.876, 0, 3, 1, 2, false);
