@@ -12,3 +12,19 @@
 2026-12-13 22:06:09 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/import.json
 2026-12-13 22:06:09 [main] WARN  org.example.service.SessionService - Skipped 3 duplicate sessions
 2026-12-13 22:06:09 [main] INFO  org.example.service.SessionService - Imported 0 sessions
+2026-12-13 22:18:36 [main] WARN  org.example.service.SessionService - Skipped 1 duplicate sessions
+2026-12-13 22:18:36 [main] INFO  org.example.service.SessionService - Imported 1 sessions
+2026-12-13 22:18:36 [main] INFO  org.example.service.SessionService - Added new session id=1
+2026-12-13 22:18:36 [main] WARN  org.example.service.SessionService - Attempt to remove missing id=99
+2026-12-13 22:18:36 [main] INFO  org.example.service.SessionService - Removing session id=2
+2026-12-13 22:18:36 [main] DEBUG org.example.storage.FileSessionRepository - Journal file /tmp/junit-16855738180850614664/nope.json not found, starting empty
+2026-12-13 22:18:36 [main] DEBUG org.example.storage.FileSessionRepository - Saved 2 sessions to /tmp/junit-14365869326741764472/sessions.json
+2026-12-13 22:18:36 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 2 sessions from /tmp/junit-14365869326741764472/sessions.json
+2026-12-13 22:18:56 [main] WARN  org.example.service.SessionService - Skipped 1 duplicate sessions
+2026-12-13 22:18:56 [main] INFO  org.example.service.SessionService - Imported 1 sessions
+2026-12-13 22:18:56 [main] INFO  org.example.service.SessionService - Added new session id=1
+2026-12-13 22:18:56 [main] WARN  org.example.service.SessionService - Attempt to remove missing id=99
+2026-12-13 22:18:56 [main] INFO  org.example.service.SessionService - Removing session id=2
+2026-12-13 22:19:09 [main] DEBUG org.example.storage.FileSessionRepository - Journal file /tmp/junit-10676069432883516361/nope.json not found, starting empty
+2026-12-13 22:19:09 [main] DEBUG org.example.storage.FileSessionRepository - Saved 2 sessions to /tmp/junit-5360571069017830353/sessions.json
+2026-12-13 22:19:09 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 2 sessions from /tmp/junit-5360571069017830353/sessions.json
