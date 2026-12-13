@@ -1,10 +1,15 @@
 package org.example.service;
 
+import org.example.model.RaceSession;
 import org.example.model.Session;
+import org.example.model.SessionType;
 import org.example.storage.SessionRepository;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+import static java.util.stream.Collectors.counting;
 
 public class SessionService {
     private final SessionRepository repository;
@@ -26,7 +31,7 @@ public class SessionService {
 
     public boolean removeById(int id) {
         boolean removed = sessions.removeIf(session -> session.getId() == id);
-        if  (removed) {
+        if (removed) {
             repository.saveAll(sessions);
         }
         return removed;
@@ -50,4 +55,23 @@ public class SessionService {
         return max;
     }
 
+    public List<Session> filter(Predicate<Session> criteria) {
+        return sessions.stream().filter(criteria).toList();
+    }
+
+    public List<Session> sorted(Comparator<Session> order) {
+        return sessions.stream().sorted(order).toList();
+    }
+
+    public Map<SessionType, Long> countByType() {
+        return sessions.stream().collect(Collectors.groupingBy(Session::getSessionType, counting()));
+    }
+
+    public long countDnf() {
+        return filter(s -> s instanceof RaceSession race && race.isDnf()).size();
+    }
+
+    public Optional<Session> bestLapOnTrack(String track) {
+        return filter(s -> Objects.equals(s.getTrackName(), track)).stream().min(Comparator.comparingDouble(Session::getBestLapSeconds));
+    }
 }
