@@ -1,9 +1,18 @@
 package org.example.model;
 
+import com.fasterxml.jackson.annotation.JsonSubTypes;
+import com.fasterxml.jackson.annotation.JsonTypeInfo;
+
 import java.time.LocalDate;
 
 import static org.example.model.Checks.*;
 
+@JsonTypeInfo(use = JsonTypeInfo.Id.NAME, property = "type")
+@JsonSubTypes({
+        @JsonSubTypes.Type(value = PracticeSession.class, name = "PRACTICE"),
+        @JsonSubTypes.Type(value = QualifyingSession.class, name = "QUALIFYING"),
+        @JsonSubTypes.Type(value = RaceSession.class, name = "RACE"),
+})
 public abstract class Session {
     private final int id;
     private final String trackName;

@@ -1,5 +1,8 @@
 package org.example.model;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 import java.time.LocalDate;
 
 import static org.example.model.Checks.*;
@@ -7,14 +10,15 @@ import static org.example.model.Checks.*;
 public class QualifyingSession extends Session {
     private int gridPosition;
 
-    public QualifyingSession(int id,
-                             String trackName,
-                             String carName,
-                             LocalDate date,
-                             Weather weather,
-                             double bestLapSeconds,
-                             int lapsCount,
-                             int gridPosition) {
+    @JsonCreator
+    public QualifyingSession(@JsonProperty("id") int id,
+                             @JsonProperty("trackName") String trackName,
+                             @JsonProperty("carName") String carName,
+                             @JsonProperty("date") LocalDate date,
+                             @JsonProperty("weather" )Weather weather,
+                             @JsonProperty("bestLapSeconds") double bestLapSeconds,
+                             @JsonProperty("lapsCount") int lapsCount,
+                             @JsonProperty("gridPosition") int gridPosition) {
         super(id, trackName, carName, date, weather, bestLapSeconds, lapsCount);
         this.gridPosition = requirePosition(gridPosition, "Grid Position");
     }

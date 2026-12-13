@@ -1,5 +1,8 @@
 package org.example.model;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 import java.time.LocalDate;
 
 import static org.example.model.Checks.*;
@@ -10,17 +13,18 @@ public class RaceSession extends Session {
     private int pitStopsCount;
     private boolean dnf;
 
-    public RaceSession(int id,
-                       String trackName,
-                       String carName,
-                       LocalDate date,
-                       Weather weather,
-                       double bestLapSeconds,
-                       int lapsCount,
-                       int startPosition,
-                       int finishPosition,
-                       int pitStopsCount,
-                       boolean dnf) {
+    @JsonCreator
+    public RaceSession(@JsonProperty("id") int id,
+                       @JsonProperty("trackName") String trackName,
+                       @JsonProperty("carName") String carName,
+                       @JsonProperty("date") LocalDate date,
+                       @JsonProperty("weather" )Weather weather,
+                       @JsonProperty("bestLapSeconds") double bestLapSeconds,
+                       @JsonProperty("lapsCount") int lapsCount,
+                       @JsonProperty("startPosition") int startPosition,
+                       @JsonProperty("finishPosition") int finishPosition,
+                       @JsonProperty("pitStopsCount") int pitStopsCount,
+                       @JsonProperty("dnf") boolean dnf) {
         super(id, trackName, carName, date, weather, bestLapSeconds, lapsCount);
         this.startPosition = requirePosition(startPosition, "Start Position");
         this.finishPosition = requireNonNegative(finishPosition, "Finish Position");
