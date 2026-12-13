@@ -1,7 +1,9 @@
 package org.example.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
+import org.apache.logging.log4j.core.config.plugins.validation.constraints.ValidHost;
 
 import java.time.LocalDate;
 
@@ -74,6 +76,7 @@ public abstract class Session {
         this.lapsCount = requireNonNegative(lapsCount, "Laps Count");
     }
 
+    @JsonIgnore
     public abstract SessionType getSessionType();
 
     @Override

@@ -15,7 +15,7 @@ public class PracticeSession extends Session {
                            @JsonProperty("trackName") String trackName,
                            @JsonProperty("carName") String carName,
                            @JsonProperty("date") LocalDate date,
-                           @JsonProperty("weather" )Weather weather,
+                           @JsonProperty("weather") Weather weather,
                            @JsonProperty("bestLapSeconds") double bestLapSeconds,
                            @JsonProperty("lapsCount") int lapsCount,
                            @JsonProperty("goal") String goal) {
