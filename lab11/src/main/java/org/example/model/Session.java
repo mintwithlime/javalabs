@@ -30,9 +30,11 @@ public abstract class Session {
     public int getId() {
         return id;
     }
+
     public String getTrackName() {
         return trackName;
     }
+
     public String getCarName() {
         return carName;
     }
@@ -62,4 +64,10 @@ public abstract class Session {
     }
 
     public abstract SessionType getSessionType();
+
+    @Override
+    public String toString() {
+        return "[%s] %s | %s | %s | %s | best %.3f s | %d laps".formatted(
+                getSessionType(), trackName, carName, date, weather, bestLapSeconds, lapsCount);
+    }
 }
