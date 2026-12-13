@@ -1,0 +1,14 @@
+2026-12-13 21:49:43 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
+2026-12-13 21:49:43 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/import.json
+2026-12-13 21:49:43 [main] INFO  org.example.service.SessionService - Imported 0 sessions
+2026-12-13 21:52:56 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
+2026-12-13 21:52:56 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/import.json
+2026-12-13 21:52:56 [main] INFO  org.example.service.SessionService - Imported 0 sessions
+2026-12-13 21:55:49 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
+2026-12-13 21:55:49 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/import.json
+2026-12-13 21:55:49 [main] INFO  org.example.service.SessionService - Imported 0 sessions
+2026-12-13 22:06:09 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
+2026-12-13 22:06:09 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/import.json
+2026-12-13 22:06:09 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/import.json
+2026-12-13 22:06:09 [main] WARN  org.example.service.SessionService - Skipped 3 duplicate sessions
+2026-12-13 22:06:09 [main] INFO  org.example.service.SessionService - Imported 0 sessions
