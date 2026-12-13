@@ -2,6 +2,8 @@ package org.example.model;
 
 import java.time.LocalDate;
 
+import static org.example.model.Checks.*;
+
 public abstract class Session {
     private final int id;
     private final String trackName;
@@ -18,13 +20,13 @@ public abstract class Session {
                       Weather weather,
                       double bestLapSeconds,
                       int lapsCount) {
-        this.id = id;
-        this.trackName = trackName;
-        this.carName = carName;
-        this.date = date;
-        this.weather = weather;
-        this.bestLapSeconds = bestLapSeconds;
-        this.lapsCount = lapsCount;
+        this.id = requirePositive(id, "Id");
+        this.trackName = requireNonNullNonBlank(trackName, "Track");
+        this.carName = requireNonNullNonBlank(carName, "Car");
+        this.date = requireNonNull(date, "Date");
+        this.weather = requireNonNull(weather, "Weather");
+        this.bestLapSeconds = requirePositive(bestLapSeconds, "Best Lap");
+        this.lapsCount = requireNonNegative(lapsCount, "Laps Count");
     }
 
     public int getId() {
@@ -56,11 +58,11 @@ public abstract class Session {
     }
 
     public void setBestLapSeconds(double bestLapSeconds) {
-        this.bestLapSeconds = bestLapSeconds;
+        this.bestLapSeconds = requirePositive(bestLapSeconds, "Best Lap");
     }
 
     public void setLapsCount(int lapsCount) {
-        this.lapsCount = lapsCount;
+        this.lapsCount = requireNonNegative(lapsCount, "Laps Count");
     }
 
     public abstract SessionType getSessionType();

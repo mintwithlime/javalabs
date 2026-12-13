@@ -2,6 +2,8 @@ package org.example.model;
 
 import java.time.LocalDate;
 
+import static org.example.model.Checks.*;
+
 public class RaceSession extends Session {
     private final int startPosition;
     private int finishPosition;
@@ -20,9 +22,9 @@ public class RaceSession extends Session {
                        int pitStopsCount,
                        boolean dnf) {
         super(id, trackName, carName, date, weather, bestLapSeconds, lapsCount);
-        this.startPosition = startPosition;
-        this.finishPosition = finishPosition;
-        this.pitStopsCount = pitStopsCount;
+        this.startPosition = requirePosition(startPosition, "Start Position");
+        this.finishPosition = requireNonNegative(finishPosition, "Finish Position");
+        this.pitStopsCount = requireNonNegative(pitStopsCount, "Pit Stop Count");
         this.dnf = dnf;
     }
 
@@ -48,11 +50,11 @@ public class RaceSession extends Session {
     }
 
     public void setFinishPosition(int finishPosition) {
-        this.finishPosition = finishPosition;
+        this.finishPosition = requireNonNegative(finishPosition, "Finish Position");
     }
 
     public void setPitStopsCount(int pitStopsCount) {
-        this.pitStopsCount = pitStopsCount;
+        this.pitStopsCount = requireNonNegative(pitStopsCount, "Pit Stop Count");
     }
 
     public void setDnf(boolean dnf) {

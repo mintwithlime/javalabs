@@ -2,6 +2,8 @@ package org.example.model;
 
 import java.time.LocalDate;
 
+import static org.example.model.Checks.*;
+
 public class QualifyingSession extends Session {
     private int gridPosition;
 
@@ -14,7 +16,7 @@ public class QualifyingSession extends Session {
                              int lapsCount,
                              int gridPosition) {
         super(id, trackName, carName, date, weather, bestLapSeconds, lapsCount);
-        this.gridPosition = gridPosition;
+        this.gridPosition = requirePosition(gridPosition, "Grid Position");
     }
 
     public int getGridPosition() {
@@ -22,7 +24,7 @@ public class QualifyingSession extends Session {
     }
 
     public void setGridPosition(int gridPosition) {
-        this.gridPosition = gridPosition;
+        this.gridPosition = requirePosition(gridPosition, "Grid Position");
     }
 
     @Override
