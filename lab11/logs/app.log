@@ -28,3 +28,5 @@
 2026-12-13 22:19:09 [main] DEBUG org.example.storage.FileSessionRepository - Journal file /tmp/junit-10676069432883516361/nope.json not found, starting empty
 2026-12-13 22:19:09 [main] DEBUG org.example.storage.FileSessionRepository - Saved 2 sessions to /tmp/junit-5360571069017830353/sessions.json
 2026-12-13 22:19:09 [main] DEBUG org.example.storage.FileSessionRepository - Loaded 2 sessions from /tmp/junit-5360571069017830353/sessions.json
+2026-12-13 23:12:46 [main] INFO  org.example.service.SessionService - Added new session id=1
+2026-12-13 23:14:57 [main] INFO  org.example.service.SessionService - Added new session id=1
