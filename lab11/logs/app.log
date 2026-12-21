@@ -83,3 +83,6 @@
 2026-12-21 23:14:12 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/sessions.json
 2026-12-21 23:20:36 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Saved 4 sessions to data/sessions.json
 2026-12-21 23:20:36 [JavaFX Application Thread] INFO  org.example.service.SessionService - Added new session id=9
+2026-12-21 23:29:20 [main] DEBUG org.example.storage.FileSessionRepository - Saved 18 sessions to data/sessions.json
+2026-12-21 23:29:29 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 18 sessions from data/sessions.json
+2026-12-21 23:32:03 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 18 sessions from data/sessions.json

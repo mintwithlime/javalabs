@@ -47,6 +47,8 @@ public class MainWindow {
                     }
                 }));
 
+        statsButton.setOnAction(e -> new StatsDialog(controller).showAndWait(stage));
+
         deleteButton.setOnAction(e -> {
             Session selected = table.getSelectionModel().getSelectedItem();
             if (selected == null) {
@@ -62,6 +64,8 @@ public class MainWindow {
                 }
             });
         });
+
+        statsButton.setOnAction(e -> new StatsDialog(controller).showAndWait(stage));
 
         HBox buttons = new HBox(10, addButton, deleteButton, statsButton);
         buttons.setPadding(new Insets(10));

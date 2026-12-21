@@ -104,4 +104,12 @@ public class SessionService {
     public Optional<Session> bestLapOnTrack(String track) {
         return filter(s -> Objects.equals(s.getTrackName(), track)).stream().min(Comparator.comparingDouble(Session::getBestLapSeconds));
     }
+
+    public Map<String, Session> bestLapPerTrack() {
+        return sessions.stream()
+                .collect(Collectors.toMap(
+                        Session::getTrackName,
+                        session -> session,
+                        (a, b) -> a.getBestLapSeconds() <= b.getBestLapSeconds() ? a : b));
+    }
 }
