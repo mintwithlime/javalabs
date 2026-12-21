@@ -5,17 +5,23 @@ import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
+import org.example.controller.SessionController;
+import org.example.model.Session;
+import org.example.service.SessionService;
+import org.example.storage.FileSessionRepository;
+import org.example.storage.SessionRepository;
+import org.example.view.MainWindow;
+
+import java.nio.file.Path;
 
 public class App extends Application {
 
     @Override
     public void start(Stage primaryStage) throws Exception {
-        Label label = new Label("RaceStat");
-        VBox root = new VBox(10, label);
-        Scene scene = new Scene(root, 640, 480);
+        SessionRepository repository = new FileSessionRepository(Path.of("data/sessions.json"));
+        SessionService service = new SessionService(repository);
+        SessionController controller = new SessionController(service);
 
-        primaryStage.setTitle("RaceStat");
-        primaryStage.setScene(scene);
-        primaryStage.show();
+        new MainWindow(controller).show(primaryStage);
     }
 }
