@@ -86,3 +86,4 @@
 2026-12-21 23:29:20 [main] DEBUG org.example.storage.FileSessionRepository - Saved 18 sessions to data/sessions.json
 2026-12-21 23:29:29 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 18 sessions from data/sessions.json
 2026-12-21 23:32:03 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 18 sessions from data/sessions.json
+2026-12-21 23:36:31 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 18 sessions from data/sessions.json

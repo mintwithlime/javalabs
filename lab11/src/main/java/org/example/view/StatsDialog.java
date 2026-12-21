@@ -41,7 +41,8 @@ public class StatsDialog {
                 column("Type", session -> session.getSessionType().name()),
                 column("Car", Session::getCarName),
                 column("Date", session -> session.getDate().toString()),
-                column("Best Lap", session -> String.format("%.3f", session.getBestLapSeconds())));
+                column("Best Lap", session -> String.format("%.3f", session.getBestLapSeconds()),
+                        Comparator.comparingDouble(Double::parseDouble)));
         bestLaps.getItems().setAll(controller.bestLapPerTrack().values().stream()
                 .sorted(Comparator.comparing(Session::getTrackName))
                 .toList());
@@ -69,6 +70,14 @@ public class StatsDialog {
         TableColumn<Session, String> column = new TableColumn<>(title);
         column.setCellValueFactory(data ->
                 new ReadOnlyObjectWrapper<>(extractor.apply(data.getValue())));
+        return column;
+    }
+
+    private TableColumn<Session, String> column(String title,
+                                                Function<Session, String> extractor,
+                                                Comparator<String> comparator) {
+        TableColumn<Session, String> column = column(title, extractor);
+        column.setComparator(comparator);
         return column;
     }
 }

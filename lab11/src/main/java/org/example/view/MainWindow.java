@@ -10,6 +10,7 @@ import javafx.stage.Stage;
 import org.example.controller.SessionController;
 import org.example.model.Session;
 
+import java.util.Comparator;
 import java.util.function.Function;
 
 public class MainWindow {
@@ -27,8 +28,10 @@ public class MainWindow {
                 column("Car", Session::getCarName),
                 column("Date", session -> session.getDate().toString()),
                 column("Weather", session -> session.getWeather().name()),
-                column("Best Lap", session -> String.format("%.3f", session.getBestLapSeconds())),
-                column("Laps", session -> String.valueOf(session.getLapsCount()))
+                column("Best Lap", session -> String.format("%.3f", session.getBestLapSeconds()),
+                        Comparator.comparingDouble(Double::parseDouble)),
+                column("Laps", session -> String.valueOf(session.getLapsCount()),
+                        Comparator.comparingInt(Integer::parseInt))
         );
         refresh();
 
@@ -82,6 +85,14 @@ public class MainWindow {
         TableColumn<Session, String> column = new TableColumn<>(title);
         column.setCellValueFactory(data ->
                 new ReadOnlyObjectWrapper<>(extractor.apply(data.getValue())));
+        return column;
+    }
+
+    private TableColumn<Session, String> column(String title,
+                                                Function<Session, String> extractor,
+                                                Comparator<String> comparator) {
+        TableColumn<Session, String> column = column(title, extractor);
+        column.setComparator(comparator);
         return column;
     }
 }
