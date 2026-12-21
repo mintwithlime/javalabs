@@ -32,3 +32,54 @@
 2026-12-13 23:14:57 [main] INFO  org.example.service.SessionService - Added new session id=1
 2026-12-21 22:30:40 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
 2026-12-21 22:31:13 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
+2026-12-21 22:50:13 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 6 sessions from data/sessions.json
+2026-12-21 22:50:25 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Saved 5 sessions to data/sessions.json
+2026-12-21 22:50:25 [JavaFX Application Thread] INFO  org.example.service.SessionService - Removing session id=3
+2026-12-21 22:50:25 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:31 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:31 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:36 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:36 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:37 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:37 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:37 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:37 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:37 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:37 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:37 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:37 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:37 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:37 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:37 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:37 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:38 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:38 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:38 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:38 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:38 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:38 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:38 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:38 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:39 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:39 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:42 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:42 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:42 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:42 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:43 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:43 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:43 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:43 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:50:46 [JavaFX Application Thread] WARN  org.example.service.SessionService - Attempt to remove missing id=3
+2026-12-21 22:50:46 [JavaFX Application Thread] INFO  org.example.controller.SessionController - Deleted session id = 3
+2026-12-21 22:51:30 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 5 sessions from data/sessions.json
+2026-12-21 22:58:59 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 5 sessions from data/sessions.json
+2026-12-21 22:59:12 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Saved 4 sessions to data/sessions.json
+2026-12-21 22:59:12 [JavaFX Application Thread] INFO  org.example.service.SessionService - Removing session id=7
+2026-12-21 22:59:36 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Saved 3 sessions to data/sessions.json
+2026-12-21 22:59:36 [JavaFX Application Thread] INFO  org.example.service.SessionService - Removing session id=10
+2026-12-21 23:00:54 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/sessions.json
+2026-12-21 23:09:47 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/sessions.json
+2026-12-21 23:14:12 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Loaded 3 sessions from data/sessions.json
+2026-12-21 23:20:36 [JavaFX Application Thread] DEBUG org.example.storage.FileSessionRepository - Saved 4 sessions to data/sessions.json
+2026-12-21 23:20:36 [JavaFX Application Thread] INFO  org.example.service.SessionService - Added new session id=9

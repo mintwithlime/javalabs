@@ -1,10 +1,11 @@
 package org.example.view;
 
 import javafx.beans.property.ReadOnlyObjectWrapper;
+import javafx.geometry.Insets;
 import javafx.scene.Scene;
-import javafx.scene.control.TableColumn;
-import javafx.scene.control.TableView;
+import javafx.scene.control.*;
 import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 import org.example.controller.SessionController;
 import org.example.model.Session;
@@ -34,6 +35,37 @@ public class MainWindow {
         BorderPane root = new BorderPane(table);
         stage.setScene(new Scene(root, 900, 500));
         stage.setTitle("RaceStat");
+
+        Button addButton = new Button("Add");
+        Button deleteButton = new Button("Delete");
+        Button statsButton = new Button("Statistics");
+
+        addButton.setOnAction(e -> new SessionDialog(controller).showAndWait(stage)
+                .ifPresent(session -> {
+                    if (controller.add(session)) {
+                        refresh();
+                    }
+                }));
+
+        deleteButton.setOnAction(e -> {
+            Session selected = table.getSelectionModel().getSelectedItem();
+            if (selected == null) {
+                new Alert(Alert.AlertType.INFORMATION, "Select a session to delete").showAndWait();
+                return;
+            }
+
+            Alert confirm = new Alert(Alert.AlertType.CONFIRMATION,
+                    "Delete session #" + selected.getId() + " on " + selected.getTrackName() + "?");
+            confirm.showAndWait().ifPresent(bt -> {
+                if (bt == ButtonType.OK && controller.remove(selected.getId())) {
+                    refresh();
+                }
+            });
+        });
+
+        HBox buttons = new HBox(10, addButton, deleteButton, statsButton);
+        buttons.setPadding(new Insets(10));
+        root.setBottom(buttons);
         stage.show();
     }
 
